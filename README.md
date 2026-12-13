@@ -28,6 +28,7 @@ A curated list of projects, tools, and resources for building and running AI-ass
 ## Articles
 
 - [StrongDM Software Factory](https://factory.strongdm.ai/) — How StrongDM uses specs and test scenarios to guide and verify work done by coding agents.
+- [How to Run Claude Code and Codex Together](https://orkas.ai/blog/claude-code-codex-together/?source=gh_softwarefactories) — A guide to using two coding agents for planning, implementation, and cross-review, with explicit Git worktrees for concurrent changes.
 
 ## Talks & Demos
 
