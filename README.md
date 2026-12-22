@@ -15,6 +15,7 @@ A curated list of projects, tools, and resources for building and running AI-ass
 ## Open Source
 
 - [GitHub Agentic Workflows](https://github.com/github/gh-aw) — Define AI-assisted workflows for tasks like issue triage and pull request review in GitHub Actions.
+- [i247](https://github.com/maddevsio/i247) — Run a software factory inside an agent development environment (T3 Code; Orca in pilot) where developers set goals, respond to blockers, and evolve rules and process while the factory breaks goals into tasks, assigns agents, runs independent reviews, and delivers using GitHub issues and pull requests as its own ledger.
 - [Open Factory Spec](https://github.com/warpdotdev/open-factory-spec) — Define a software factory’s agents, workflows, and governance rules in Markdown and YAML.
 - [OpenAI Symphony](https://github.com/openai/symphony) — Turn issue tracker tasks into isolated coding-agent runs.
 
